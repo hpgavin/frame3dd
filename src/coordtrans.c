@@ -25,6 +25,7 @@
 
 #include "coordtrans.h"
 #include "HPGutil.h"
+#include "NRutil.h"
 
 /* -------------------------------------------------------------------------
 COORD_TRANS - calculate the 9 elements of the block-diagonal 12-by-12
@@ -134,7 +135,7 @@ void atma(
 	double t7, double t8, double t9,
 	double **m, float r1, float r2
 ){
-	double  **a, **ma, **dmatrix();
+	double  **a, **ma; //, **dmatrix();
 	int     i,j,k;
 
 	a  = dmatrix(1,12,1,12);

@@ -30,6 +30,7 @@
 
 #include "common.h" 
 #include "HPGutil.h" 
+#include "NRutil.h"
 
 
 /**

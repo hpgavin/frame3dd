@@ -1796,11 +1796,15 @@ void write_input_data (
 	fprintf(fp," but with no warranty.\n");
 	fprintf(fp,"For details see the GNU Public Licence:");
 	fprintf(fp," http://www.fsf.org/copyleft/gpl.html\n");
-	for (i=1; i<=80; i++)	fprintf(fp,"_"); fprintf(fp,"\n\n");
+	for (i=1; i<=80; i++)
+		fprintf(fp,"_");
+	fprintf(fp,"\n\n");
 	fprintf(fp,"%s\n",title);
 	fprintf(fp, "%s", ctime(&now) );
 
-	for (i=1; i<=80; i++)	fprintf(fp,"_");	fprintf(fp,"\n");
+	for (i=1; i<=80; i++)
+		fprintf(fp,"_");
+	fprintf(fp,"\n");
 
 	fprintf(fp,"In 2D problems the Y-axis is vertical.  ");
 #if Zvert
@@ -1809,14 +1813,18 @@ void write_input_data (
 	fprintf(fp,"In 3D problems the Y-axis is vertical.\n");
 #endif
 
-	for (i=1; i<=80; i++)	fprintf(fp,"_");	fprintf(fp,"\n");
+	for (i=1; i<=80; i++)
+		fprintf(fp,"_");
+	fprintf(fp,"\n");
 
 	fprintf(fp,"%5d NODES          ", nN ); 
 	fprintf(fp,"%5d FIXED NODES    ", nR );
 	fprintf(fp,"%5d FRAME ELEMENTS ", nE ); 
 	fprintf(fp,"%3d LOAD CASES   \n", nL );
 
-	for (i=1; i<=80; i++)	fprintf(fp,"_"); fprintf(fp,"\n");
+	for (i=1; i<=80; i++)
+		fprintf(fp,"_");
+	fprintf(fp,"\n");
 
 	fprintf(fp,"N O D E   D A T A       ");
 	fprintf(fp,"                                    R E S T R A I N T S\n");
